@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Send Bill to WhatsApp",
+  "version": "0.1.0",
+  "description": "Send a printed bill to the customer as a PDF over WhatsApp.",
+  "permissions": ["printerProvider", "storage"],
+  "optional_permissions": ["downloads"],
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Receipt history"
+  },
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
